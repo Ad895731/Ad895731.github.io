@@ -1,0 +1,35 @@
+{
+    "name": "Aditya Pandey — Software Engineer",
+    "short_name": "Aditya.dev",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#090B0E",
+    "theme_color": "#10B981",
+    "description": "Personal engineering portfolio for Aditya Pandey — FastAPI, Flutter, and applied ML/RAG.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
